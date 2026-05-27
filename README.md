@@ -1,1 +1,3 @@
 # faceRecognition
+
+This project is a real-time face detection camera app created with Python. It uses the cv2 library from OpenCV to open the webcam, process each video frame, detect human faces with a Haar Cascade classifier, draw rectangles around the detected faces, and display the number of faces on the screen. It also uses the datetime library to save screenshots with a unique time-based filename when the user presses the space key. The main idea of the project is to analyze the webcam video frame by frame, identify faces, show them visually to the user, and allow the user to close the app with the ESC key.
